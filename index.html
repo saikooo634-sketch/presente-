@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Surpresa pra minha irmã 💖</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pacifico&family=Roboto:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      text-align: center;
+    }
+
+    /* === Intro / Tela preta === */
+    #intro {
+      background: black;
+      color: #00ffcc;
+      font-family: 'Press Start 2P', cursive;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #intro h1 {
+      font-size: 20px;
+      animation: pisca 1s infinite;
+    }
+
+    @keyframes pisca {
+      0% { opacity: 1; }
+      50% { opacity: 0.3; }
+      100% { opacity: 1; }
+    }
+
+    #intro button {
+      margin-top: 30px;
+      padding: 10px 20px;
+      font-family: 'Press Start 2P', cursive;
+      font-size: 14px;
+      background: #111;
+      color: #00ffcc;
+      border: 2px solid #00ffcc;
+      cursor: pointer;
+    }
+
+    #intro button:hover {
+      background: #00ffcc;
+      color: black;
+    }
+
+    /* === Quiz === */
+    #quiz {
+      background: black;
+      color: #00ffcc;
+      font-family: 'Press Start 2P', cursive;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #quiz input {
+      font-family: 'Press Start 2P', cursive;
+      padding: 8px;
+      margin: 10px;
+      font-size: 14px;
+      text-transform: uppercase;
+      border: 2px solid #00ffcc;
+      background: black;
+      color: #00ffcc;
+      text-align: center;
+    }
+
+    #quiz button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-family: 'Press Start 2P', cursive;
+      font-size: 14px;
+      background: #111;
+      color: #00ffcc;
+      border: 2px solid #00ffcc;
+      cursor: pointer;
+    }
+
+    #quiz button:hover {
+      background: #00ffcc;
+      color: black;
+    }
+
+    /* === Surpresa === */
+    #surpresa {
+      display: none;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      color: #333;
+      font-family: 'Roboto', sans-serif;
+      min-height: 100vh;
+      padding: 50px 20px;
+    }
+
+    #surpresa h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3em;
+      color: #d6336c;
+    }
+
+    #surpresa h2 {
+      font-size: 2em;
+      margin: 20px 0 10px;
+    }
+
+    #surpresa p {
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+
+    #surpresa img {
+      width: 200px;
+      border-radius: 20px;
+      margin: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    #surpresa button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      border: none;
+      border-radius: 10px;
+      background: #ff5e78;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #surpresa button:hover {
+      background: #d6336c;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- === Música de fundo === -->
+  <audio id="musica" src="ytmp3free.cc_tribalistas-velha-infancia-youtubemp3free.org.mp3" loop></audio>
+
+  <!-- === Tela Inicial === -->
+  <div id="intro">
+    <h1>🕹️ Pressione START para jogar 🕹️</h1>
+    <button onclick="abrirQuiz()">START</button>
+  </div>
+
+  <!-- === Quiz === -->
+  <div id="quiz" style="display:none;">
+    <h2>? simbolo.</h2>
+    <input type="text" id="resposta1" placeholder="Digite aqui">
+
+    <h2>dia importante pra mim</h2>
+    <input type="text" id="resposta2" placeholder="Digite aqui">
+
+    <br>
+    <button onclick="verificar()">Enviar</button>
+    <p id="feedback"></p>
+  </div>
+
+  <!-- === Surpresa === -->
+  <div id="surpresa">
+    <h1>💖 Parabéns maninha! 💖</h1>
+    <p>Você acertou o quiz e provavelmente errou mais de 1 vez ❤️!</p>
+
+    <div>
+
+    </div>
+
+    <div class="quote">
+      🌸 "Irmãos podem brigar, mas no fim das contas são sempre o maior apoio um do outro." 🌸
+
+Não sei como escrever em palavras o quanto eu amo você minha pequena, você é a coisinha mais
+importante na minha vida inteira e acima de tudo eu sempre vou estar aqui por você, e você sabe que
+isso é verdade porque independente de tudo eu nunca te abandonaria por nada ❤️
+já disse isso mais de mil vezes, porém eu repito, tenho muito orgulho de você, e quero ver você realizando todos os 
+seus sonhos, e mesmo que você pense que não vai conseguir e que você talvez pense que tudo vai ser um fracasso, lembra que
+isso não é verdade e que mesmo que a situação esteja dificil, sempre tem alguém torcendo por você!
+Claro que também não pode faltar falar que as vezes brigamos KKKKKKKKKKKKKKKK mas isso afinal faz parte e no fundo a
+gente sempre se resolve 
+
+Mas tirando esse fato, você ja deve ter se perguntado oque faz eu te amar tanto né maninha?
+Bom, essa é uma pergunta bem facil de te responder e você ja deve ter pensado que é só porque você é literalmente minha irmã de sangue, mas não se
+trata só disso não >:D
+
+Eu te amo porque você sabe ser você maninha, você é unica do seu jeitinho, o seu jeito de sorrir, seu jeito de pensar, tudo isso é
+unico somente de você minha fofucha, eu não aceito ninguém além de você como minha irmã, você é unica e eu só quero e preciso de você :3
+
+tudo que eu já falei pra você até hoje pequena foi falado do fundo do meu coração, cada vez que eu pedi um abraço, um eu ti amo, carinho, 
+cada momento que a gente se divertiu, momentos tristes, felizes e até mesmo ter
+virado 3 noites inteiras pra aprender a programar e fazer esse site no bloco de notas, tudo foi feito com todo o amor do mundo que eu tenho
+e pode ter certeza que se for pra te ver sorrindo, eu faço qualquer coisa ❤️
+
+    </div>
+
+    <button onclick="alert('Te amo minha estrelinha que ilumina meus dias ❤️')">Clique aqui</button>
+  </div>
+
+  <script>
+    function abrirQuiz() {
+      document.getElementById("intro").style.display = "none";
+      document.getElementById("quiz").style.display = "flex";
+    }
+
+    function verificar() {
+      let r1 = document.getElementById("resposta1").value.trim().toUpperCase();
+      let r2 = document.getElementById("resposta2").value.trim();
+
+      // respostas corretas
+      if (r1 === "SZ" && r2 === "08/04") {
+        document.getElementById("quiz").style.display = "none";
+        document.getElementById("surpresa").style.display = "block";
+        
+        // tocar música
+        const musica = document.getElementById("musica");
+        musica.volume = 0.3; // volume 30%
+        musica.play();
+      } else {
+        document.getElementById("feedback").innerHTML = "❌ Errou sua burrinha, tenta de novo!";
+      }
+    }
+  </script>
+
+</body>
+</html>
